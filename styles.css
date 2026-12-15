@@ -1021,3 +1021,35 @@ marca de agua (contorno, nunca relleno — de ahí que ninguna fila quede
 .recording-panel video{display:block; width:100%; max-height:70vh; background:#000}
 .recording-panel a{display:inline-block; margin-top:12px}
 .recording-close{position:absolute; top:12px; right:16px; border:0; background:transparent; color:var(--ink); font-size:2rem; line-height:1; cursor:pointer}
+/* ganadores: miniaturas con vista previa (ver infografía completa) */
+.podium-media{
+  display:block; position:relative; width:100%; max-width:150px; margin:0 auto 14px;
+  aspect-ratio:3/4; border:0; padding:0; background:none; cursor:pointer;
+  border-radius:12px; overflow:hidden;
+}
+.podium-media img{display:block; width:100%; height:100%; object-fit:cover}
+.podium-media-scrim{
+  position:absolute; inset:0; display:flex; align-items:center; justify-content:center; text-align:center; padding:10px;
+  background:linear-gradient(180deg,rgba(11,18,32,0) 45%,rgba(11,18,32,.84));
+  color:#fff; font-family:'Sora',sans-serif; font-weight:700; font-size:.74rem;
+  opacity:0; transition:opacity .18s;
+}
+.podium-media:hover .podium-media-scrim,
+.podium-media:focus-visible .podium-media-scrim{opacity:1}
+
+.mention-card{display:flex; align-items:flex-start; gap:14px}
+.mention-media{
+  flex:0 0 auto; width:72px; height:72px; border:0; padding:0; background:none; cursor:pointer;
+  border-radius:10px; overflow:hidden; transition:box-shadow .15s;
+}
+.mention-media img{display:block; width:100%; height:100%; object-fit:cover}
+.mention-media:hover, .mention-media:focus-visible{box-shadow:0 0 0 3px var(--teal-100)}
+.mention-body{min-width:0}
+
+.winner-full-img{display:block; width:100%; max-height:68vh; object-fit:contain; border-radius:10px; background:#f1f5f9}
+.winner-modal-title{font-family:'Sora',sans-serif; font-weight:700; margin:12px 0 4px; color:var(--ink)}
+.winner-modal-members{margin:0 0 10px; font-size:.86rem; color:var(--ink-soft)}
+
+@media(max-width:480px){
+  .podium-media{max-width:110px}
+}
