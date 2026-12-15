@@ -1720,3 +1720,20 @@ if (scrollCueEl && heroSectionEl) {
     .catch(() => {});
 })();
 
+/* ---------- equipos ganadores: vista previa con el overlay reutilizado ---------- */
+(function winnersPreview() {
+  document.addEventListener("click", (event) => {
+    const trigger = event.target.closest("[data-winner-trigger]");
+    if (!trigger) return;
+    const { img, title, code, rankLabel, members, pdf } = trigger.dataset;
+    openOverlay({
+      label: `Infografía completa — ${title}`,
+      bodyHtml: `
+        <h2>${rankLabel} · ${code}</h2>
+        <img class="winner-full-img" src="${img}" alt="Infografía completa del equipo ${code}: ${title}">
+        <p class="winner-modal-title">${title}</p>
+        <p class="winner-modal-members">${members}</p>
+        <a href="${pdf}" target="_blank" rel="noopener" download>Descargar PDF ↓</a>`,
+    });
+  });
+})();
