@@ -1048,10 +1048,14 @@ marca de agua (contorno, nunca relleno — de ahí que ninguna fila quede
 
 .winner-full-img{display:block; width:100%; max-height:68vh; object-fit:contain; border-radius:10px; background:#f1f5f9}
 .winner-modal-title{font-family:'Sora',sans-serif; font-weight:700; margin:12px 0 4px; color:var(--ink)}
-.winner-modal-members{margin:0 0 10px; font-size:.86rem; color:var(--ink-soft)}
+.winner-modal-members{list-style:disc; padding-left:18px; margin:0 0 10px; font-size:.86rem; color:var(--ink-soft)}
+.winner-modal-members li{margin:1px 0}
+
+.podium-members{list-style:disc; padding-left:18px; font-size:.82rem; color:var(--ink-soft); line-height:1.5; margin:4px 0 0; text-align:left}
+.podium-members li{margin:1px 0}
+.mention-members{list-style:disc; padding-left:16px; font-size:.8rem; color:var(--ink-soft); line-height:1.5; margin:4px 0 0}
+.mention-members li{margin:1px 0}
 
 @media(max-width:480px){
   .podium-media{max-width:110px}
 }
-.podium-members{font-size:.82rem; color:var(--ink-soft); line-height:1.5; margin:2px 0 0}
-.mention-members{font-size:.8rem; color:var(--ink-soft); line-height:1.5; margin:4px 0 0}
