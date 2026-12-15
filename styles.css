@@ -1053,3 +1053,5 @@ marca de agua (contorno, nunca relleno — de ahí que ninguna fila quede
 @media(max-width:480px){
   .podium-media{max-width:110px}
 }
+.podium-members{font-size:.82rem; color:var(--ink-soft); line-height:1.5; margin:2px 0 0}
+.mention-members{font-size:.8rem; color:var(--ink-soft); line-height:1.5; margin:4px 0 0}
