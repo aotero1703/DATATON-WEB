@@ -166,12 +166,12 @@ const SESIONES = [
   { mod: "M2", modName: "Procesamiento y automatización", date: "2026-09-11", time: "6:00–8:00 pm", topic: "Python I: manipulación de microdatos y limpieza con Pandas y Numpy", inst: "Alfonso Rodríguez", fmt: "Virtual",
     materials: [
       { label: "Presentación: Python I", href: "material/modulo-2/2026-09-11/ppts/Presentacion-01-Python-Alfonso.pdf", type: "ppt" },
-      { label: "Descargar material de la sesión (ZIP)", href: "https://drive.mimp.gob.pe/s/Jd4xyNjHwBDBYP6/download?path=%2FModulo%202%2F11%20set%202026&files=Material", type: "insumo" },
+      { label: "Descargar material de la sesión (ZIP)", href: "https://drive.mimp.gob.pe/s/YFGBjWtAgsqxbP2/download?path=%2FDatat%C3%B3n%20Nacional%2FCiclo%20de%20formaci%C3%B3n%20-%20Datat%C3%B3n%20Nacional%2FM%C3%B3dulos%2FModulo%202%2F11%20set%202026&files=Material", type: "insumo" },
     ],
   },
   { mod: "M2", modName: "Procesamiento y automatización", date: "2026-09-14", time: "6:00–8:00 pm", topic: "Webscraping: extracción de datos de portales oficiales", inst: "Alfonso Rodríguez", fmt: "Virtual",
     materials: [
-      { label: "Descargar material de la sesión (ZIP)", href: "https://drive.mimp.gob.pe/s/Jd4xyNjHwBDBYP6/download?path=%2FModulo%202%2F14%20set%202026&files=Material", type: "insumo" },
+      { label: "Descargar material de la sesión (ZIP)", href: "https://drive.mimp.gob.pe/s/YFGBjWtAgsqxbP2/download?path=%2FDatat%C3%B3n%20Nacional%2FCiclo%20de%20formaci%C3%B3n%20-%20Datat%C3%B3n%20Nacional%2FM%C3%B3dulos%2FModulo%202%2F14%20set%202026&files=Material", type: "insumo" },
     ],
   },
   { mod: "M2", modName: "Procesamiento y automatización", date: "2026-09-16", time: "6:00–8:00 pm", topic: "IA-Coworking: optimización de código con Codex y Claude", inst: "Alfonso Rodríguez", fmt: "Virtual",
@@ -358,8 +358,7 @@ document.addEventListener("click", (event) => {
       bodyHtml: `
         <h2>${title}</h2>
         ${tabsHtml}
-        <iframe class="ppt-frame" src="${items[0].href}" title="${items[0].label}"></iframe>
-        <a class="ppt-download" href="${items[0].href}" target="_blank" rel="noopener" download>Descargar «${items[0].label}» ↓</a>`,
+        <iframe class="ppt-frame" src="${items[0].href}" title="${items[0].label}"></iframe>`,
     });
     const panel = document.querySelector(".recording-overlay .recording-panel");
     if (panel && items.length > 1) {
@@ -369,9 +368,6 @@ document.addEventListener("click", (event) => {
           panel.querySelectorAll(".ppt-tab").forEach((t) => t.classList.remove("active"));
           tab.classList.add("active");
           panel.querySelector(".ppt-frame").src = item.href;
-          const dl = panel.querySelector(".ppt-download");
-          dl.href = item.href;
-          dl.textContent = `Descargar «${item.label}» ↓`;
         });
       });
     }
